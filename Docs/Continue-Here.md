@@ -28,5 +28,5 @@ LCK 1.4.7, Bakery (newer than any package), OPS Obfuscator. Input: `C:\Users\jac
 ## Next
 - Install and commit the shader rewrites, re-render all 4 scenes, check the BAKERY_TRIPLESH material.
 - Open issues: `Docs/Known-Issues.md` (TMP blocks in renders, no game screenshots yet, code TODO(recon)s).
-- `DevAgentSettings.accessToken` was refilled by the first Unity open and blanked again; it is in local git history
-  (commits 5f8e0d8..): rewrite history before this repo is ever pushed.
+- Unity refills `DevAgentSettings.accessToken` on every open: blank it before each commit (the validator blocks it). It is in the local-only `pre-github` history
+  branch, which must never be pushed. GitHub: private thankyoucoinbase/Tubby (main).
