@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/TUBBY_PROJECT/Scenes/Loading.unity
+    guid: ef4489c3068197583d860e4b621e99d3
+  - enabled: 1
+    path: Assets/TUBBY_PROJECT/Scenes/Main Scene.unity
+    guid: f703c1cf74b1bcc439790c4339fce599
+  - enabled: 1
+    path: Assets/TUBBY_PROJECT/Scenes/BTM.unity
+    guid: 5542a43244ecf09e9a7e73ee337ef6a1
+  - enabled: 1
+    path: Assets/TUBBY_PROJECT/Scenes/SandBox.unity
+    guid: 3b81a0966ce1128355e79c5e3b1d85ec
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 4459591155bb226e3f4b2e74769d8c0b, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d3449d0e687aba87b4d842e648aa0b59, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: a9f1d01b198c0471421c7d34c214e261, type: 2}
+  m_UseUCBPForAssetBundles: 0

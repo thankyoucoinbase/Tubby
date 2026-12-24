@@ -1,0 +1,11 @@
+*.png binary
+*.jpg binary
+*.tga binary
+*.exr binary
+*.fbx binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.dll binary
+*.so binary
+*.ttf binary

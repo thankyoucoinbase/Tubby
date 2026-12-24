@@ -1,0 +1,20 @@
+{
+  "name": "Unity.XR.Interaction.Toolkit.Samples.StarterAssets",
+  "references": [
+    "UnityEngine.UI",
+    "Unity.XR.Interaction.Toolkit",
+    "Unity.InputSystem",
+    "Unity.Mathematics",
+    "Unity.XR.CoreUtils",
+    "System.Runtime.CompilerServices.Unsafe",
+    "Unity.Burst",
+    "Unity.Burst.Unsafe",
+    "Unity.Collections",
+    "Unity.Collections.LowLevel.ILSupport",
+    "Unity.XR.Hands",
+    "Unity.XR.Management",
+    "Unity.XR.OpenXR",
+    "UnityEngine.SpatialTracking"
+  ],
+  "allowUnsafeCode": true
+}

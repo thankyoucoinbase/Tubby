@@ -1,0 +1,11 @@
+{
+  "name": "PhotonUnityNetworking.Demos",
+  "references": [
+    "Photon3Unity3D",
+    "PhotonRealtime",
+    "UnityEngine.UI",
+    "PhotonUnityNetworking",
+    "PhotonUnityNetworking.Utilities"
+  ],
+  "allowUnsafeCode": true
+}

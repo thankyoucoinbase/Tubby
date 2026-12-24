@@ -1,0 +1,1854 @@
+[
+ {
+  "path": "Assets/EasyInputs/Scripts/EasyHandAnimatons.cs",
+  "types": [
+   "|EasyHandAnimatons"
+  ]
+ },
+ {
+  "path": "Assets/EasyInputs/Scripts/EasyInputs.cs",
+  "types": [
+   "easyInputs|EasyInputs"
+  ]
+ },
+ {
+  "path": "Assets/EasyInputs/Scripts/EasyMovement.cs",
+  "types": [
+   "|EasyMovement"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/ChannelSelector.cs",
+  "types": [
+   "Photon.Chat.DemoChat|ChannelSelector"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/ChatNewGui.cs",
+  "types": [
+   "Photon.Chat.DemoChat|ChatNewGui"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/ChatSettings.cs",
+  "types": [
+   "Photon.Chat.DemoChat|ChatSettings"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/FriendItem.cs",
+  "types": [
+   "Photon.Chat.DemoChat|FriendItem"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/NamePickNewGui.cs",
+  "types": [
+   "Photon.Chat.DemoChat|NamePickNewGui"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/Utilities/ChatIdCheckerUI.cs",
+  "types": [
+   "Photon.Chat.DemoChat.Utilities|ChatIdCheckerUI"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/Utilities/DestroyOnStart.cs",
+  "types": [
+   "Photon.Chat.DemoChat.Utilities|DestroyOnStart"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/Utilities/EnableOnStart.cs",
+  "types": [
+   "Photon.Chat.DemoChat.Utilities|EnableOnStart"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/Utilities/IgnoreUiRaycastWhenInactive.cs",
+  "types": [
+   "Photon.Chat.DemoChat.Utilities|IgnoreUiRaycastWhenInactive"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/Utilities/TextButtonTransition.cs",
+  "types": [
+   "Photon.Chat.DemoChat.Utilities|TextButtonTransition"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonChat/Demos/Demo Chat/Code/Utilities/TextToggleIsOnTransition.cs",
+  "types": [
+   "Photon.Chat.DemoChat.Utilities|TextToggleIsOnTransition"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonRealtime/Demos/DemoLoadBalancing/ConnectAndJoinRandomLb.cs",
+  "types": [
+   "Photon.Realtime.Demo|ConnectAndJoinRandomLb"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoDataStream/DataStreamClient.cs",
+  "types": [
+   "DataStreamDemo|DataStreamClient"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoDataStream/DataStreamUtil.cs",
+  "types": [
+   "DataStreamDemo|Util"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoVoiceUI/Scripts/BackgroundMusicController.cs",
+  "types": [
+   "Photon.Voice.Unity.Demos|BackgroundMusicController"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoVoiceUI/Scripts/CodecSettingsUI.cs",
+  "types": [
+   "Photon.Voice.Unity.Demos.DemoVoiceUI|CodecSettingsUI"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoVoiceUI/Scripts/DemoVoiceUI.cs",
+  "types": [
+   "Photon.Voice.Unity.Demos.DemoVoiceUI|DemoVoiceUI"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoVoiceUI/Scripts/MicrophoneSelector.cs",
+  "types": [
+   "Photon.Voice.Unity.Demos.DemoVoiceUI|MicRef",
+   "Photon.Voice.Unity.Demos.DemoVoiceUI|MicrophoneSelector",
+   "Photon.Voice.Unity.Demos.DemoVoiceUI.MicrophoneSelector|MicrophoneSelectorEvent"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoVoiceUI/Scripts/PhotonDemoExtensions.cs",
+  "types": [
+   "Photon.Voice.Unity.Demos.DemoVoiceUI|PhotonDemoExtensions"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoVoiceUI/Scripts/RemoteSpeakerUI.cs",
+  "types": [
+   "Photon.Voice.Unity.Demos.DemoVoiceUI|RemoteSpeakerUI"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoVoiceUI/Scripts/SidebarToggle.cs",
+  "types": [
+   "Photon.Voice.Unity.Demos|SidebarToggle"
+  ]
+ },
+ {
+  "path": "Assets/Photon/PhotonVoice/Demos/DemoVoiceUI/Scripts/UiExtensions.cs",
+  "types": [
+   "Photon.Voice.Unity.Demos|UiExtensions"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/ChristmasLightString/GrahamVRChristmasLightGroup.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRChristmasLightGroup"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/ChristmasLightString/GrahamVRChristmasLightString.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRChristmasLightString",
+   "GrahamVR.Company.GrahamVRChristmasLightString|BulbTemplate"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminDebugDraw.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminDebugDraw"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminDrawList.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamAdminVertex",
+   "GrahamVR.Admin|GrahamAdminFont",
+   "GrahamVR.Admin.GrahamAdminFont|Glyph",
+   "GrahamVR.Admin|GrahamVRAdminDrawList",
+   "GrahamVR.Admin|GrahamAdminHalf"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminGui.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminGui",
+   "GrahamVR.Admin.GrahamVRAdminGui|AnimSlot",
+   "GrahamVR.Admin.GrahamVRAdminGui|Region",
+   "GrahamVR.Admin.GrahamVRAdminGui|ChildFrame",
+   "GrahamVR.Admin.GrahamVRAdminGui|StateMark"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminHud.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminHud"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminIcons.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminIcons"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminInput.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminInput"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminModule.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminModule",
+   "GrahamVR.Admin|GrahamAdminModuleIgnoreAttribute"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminNet.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminNet"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminPanel.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminPanel",
+   "GrahamVR.Admin.GrahamVRAdminPanel|SettingsSnapshot"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminRig.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminRig",
+   "GrahamVR.Admin.GrahamVRAdminRig|Defaults"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminSection.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamAdminTabs",
+   "GrahamVR.Admin|GrahamVRAdminSection",
+   "GrahamVR.Admin|GrahamAdminTabInfo",
+   "GrahamVR.Admin|GrahamAdminNotice"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminStats.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminStats"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminStyle.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminStyle"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminText.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminText"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminWindow.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminWindow"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminWireLibrary.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminWireLibrary",
+   "GrahamVR.Admin.GrahamVRAdminWireLibrary|Entry"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/GrahamVRAdminWireMesh.cs",
+  "types": [
+   "GrahamVR.Admin|GrahamVRAdminWireMesh",
+   "GrahamVR.Admin.GrahamVRAdminWireMesh|PositionKey",
+   "GrahamVR.Admin.GrahamVRAdminWireMesh|PositionComparer"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRDebugTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|PerformanceModule",
+   "GrahamVR.Admin.Modules|MemoryModule",
+   "GrahamVR.Admin.Modules|DeviceModule",
+   "GrahamVR.Admin.Modules|PlayerStateModule",
+   "GrahamVR.Admin.Modules|ConsoleModule",
+   "GrahamVR.Admin.Modules.ConsoleModule|Entry"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRExampleTool.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|GrahamVRExampleTool"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRExperimentalTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|GrahamAdminShapes",
+   "GrahamVR.Admin.Modules|AirPlatformsModule",
+   "GrahamVR.Admin.Modules|HandThrustersModule",
+   "GrahamVR.Admin.Modules|TestObjectsModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRFunTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|PartyFxModule",
+   "GrahamVR.Admin.Modules.PartyFxModule|PendingBurst",
+   "GrahamVR.Admin.Modules|BallCannonModule",
+   "GrahamVR.Admin.Modules|RocketBoostModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRMovementTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|JoystickFlyModule",
+   "GrahamVR.Admin.Modules|LowGravityModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRNetworkTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|ConnectionModule",
+   "GrahamVR.Admin.Modules|TrafficModule",
+   "GrahamVR.Admin.Modules|LatencySimulationModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRPlayerTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|PlayerBodyModule",
+   "GrahamVR.Admin.Modules|TeleportModule",
+   "GrahamVR.Admin.Modules|NoclipModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRPlayersTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|PlayerListModule",
+   "GrahamVR.Admin.Modules|SelectedPlayerModule",
+   "GrahamVR.Admin.Modules|RoomModerationModule",
+   "GrahamVR.Admin.Modules|ModeratorAccessModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRSettingsTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|PanelSettingsModule",
+   "GrahamVR.Admin.Modules|PointerSettingsModule",
+   "GrahamVR.Admin.Modules|PlacementSettingsModule",
+   "GrahamVR.Admin.Modules|LookSettingsModule",
+   "GrahamVR.Admin.Modules|SoundSettingsModule",
+   "GrahamVR.Admin.Modules|HelpModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRSoundboardTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|SoundboardModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRStyleTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|TubbyFxSettings",
+   "GrahamVR.Admin.Modules|TubbyFxModule",
+   "GrahamVR.Admin.Modules.TubbyFxModule|Overlay",
+   "GrahamVR.Admin.Modules.TubbyFxModule|Target"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRUtilityTools.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|WorldPointer",
+   "GrahamVR.Admin.Modules|InspectorModule",
+   "GrahamVR.Admin.Modules|MeasureModule",
+   "GrahamVR.Admin.Modules|ThemeModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRVisualsTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|OverlayModule",
+   "GrahamVR.Admin.Modules|DebugLinesModule",
+   "GrahamVR.Admin.Modules|OutlineModule",
+   "GrahamVR.Admin.Modules|RenderModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/GrahamAdminPanel/Scripts/Modules/GrahamVRWorldTab.cs",
+  "types": [
+   "GrahamVR.Admin.Modules|TimeModule",
+   "GrahamVR.Admin.Modules|PhysicsModule",
+   "GrahamVR.Admin.Modules|LocationsModule",
+   "GrahamVR.Admin.Modules|SceneModule"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Audio/GrahamVRFootstepSounds.cs",
+  "types": [
+   "GrahamVR|GrahamVRFootstepSounds"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Audio/GrahamVRImpactSound.cs",
+  "types": [
+   "GrahamVR|GrahamVRImpactSound",
+   "GrahamVR.GrahamVRImpactSound|SurfaceClips"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Audio/GrahamVRImpactSounds.cs",
+  "types": [
+   "GrahamVR|GrahamVRImpactSounds"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Audio/GrahamVRUISound.cs",
+  "types": [
+   "GrahamVR|GrahamVRUISound"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Audio/GrahamVRWindSound.cs",
+  "types": [
+   "GrahamVR|GrahamVRWindSound"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmBloodSplash.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmBloodSplash",
+   "GrahamVR.BTM.GrahamVRBtmBloodSplash|Stain",
+   "GrahamVR.BTM|BtmBloodOverlay"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmBruises.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmBruises",
+   "GrahamVR.BTM.GrahamVRBtmBruises|Hit",
+   "GrahamVR.BTM.GrahamVRBtmBruises|Marks"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmCorpseSink.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmCorpseSink"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmDismember.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmDismember",
+   "GrahamVR.BTM.GrahamVRBtmDismember|Piece",
+   "GrahamVR.BTM.GrahamVRBtmDismember|Regrow",
+   "GrahamVR.BTM|BtmPieceGlue"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmEscapeZone.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmEscapeZone"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmFaceCamera.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmFaceCamera"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmForkliftHazard.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmForkliftHazard"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmGenerator.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmGenerator"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmGeneratorSpawn.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmGeneratorSpawn"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmGeneratorSpawner.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmGeneratorSpawner"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmGoreBody.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmGoreBody",
+   "GrahamVR.BTM.GrahamVRBtmGoreBody|Fist",
+   "GrahamVR.BTM.GrahamVRBtmGoreBody|Freed",
+   "GrahamVR.BTM.GrahamVRBtmGoreBody|Tug"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmGoreSpawner.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmGoreSpawner"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmLiveTv.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmLiveTv"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmMonsterAbilities.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmMonsterAbilities"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmMonsterAvatars.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmMonsterAvatars",
+   "GrahamVR.BTM.GrahamVRBtmMonsterAvatars|Swap"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmMonsterCatalog.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmMonsterCatalog",
+   "GrahamVR.BTM.GrahamVRBtmMonsterCatalog|Monster"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmMonsterGrab.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmMonsterGrab",
+   "GrahamVR.BTM.GrahamVRBtmMonsterGrab|Held",
+   "GrahamVR.BTM.GrahamVRBtmMonsterGrab|Pull",
+   "GrahamVR.BTM.GrahamVRBtmMonsterGrab|Hand",
+   "GrahamVR.BTM.GrahamVRBtmMonsterGrab|Vanish",
+   "GrahamVR.BTM|BtmGrabEarly",
+   "GrahamVR.BTM|BtmGrabLate",
+   "GrahamVR.BTM|BtmLocalFreeze"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmMonsterSize.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmMonsterSize"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmMonsterStore.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmMonsterStore",
+   "GrahamVR.BTM.GrahamVRBtmMonsterStore|Card"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmMonsterVoice.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmMonsterVoice"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmRoundHud.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmRoundHud"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmRoundManager.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmRoundManager",
+   "GrahamVR.BTM.GrahamVRBtmRoundManager|MapEntry"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmRoundProps.cs",
+  "types": [
+   "GrahamVR.BTM|BtmRound",
+   "GrahamVR.BTM|GrahamVRBtmRoundProps"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmSonarPing.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmSonarPing",
+   "GrahamVR.BTM.GrahamVRBtmSonarPing|Piece",
+   "GrahamVR.BTM.GrahamVRBtmSonarPing|Job"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmStatusTv.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmStatusTv"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmTestRoom.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmTestRoom",
+   "GrahamVR.BTM.GrahamVRBtmTestRoom|Slot",
+   "GrahamVR.BTM.GrahamVRBtmTestRoom|Hand"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmTintGroup.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmTintGroup"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/BeTheMonster/GrahamVRBtmVoteBoard.cs",
+  "types": [
+   "GrahamVR.BTM|GrahamVRBtmVoteBoard",
+   "GrahamVR.BTM.GrahamVRBtmVoteBoard|Pad"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/FrostbitePass/GrahamVRFrostbitePass.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRFrostbitePass",
+   "GrahamVR.Company.GrahamVRFrostbitePass|Card",
+   "GrahamVR.Company|FrostbitePassXp"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/FrostbitePass/GrahamVRFrostbitePassButton.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRFrostbitePassButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/FrostbitePass/GrahamVRFrostbitePassSeason.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRFrostbitePassSeason",
+   "GrahamVR.Company.GrahamVRFrostbitePassSeason|Reward"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreAssets.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreAssets"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreBlood.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreBlood",
+   "GrahamVR.GrahamVRGoreBlood|Sheet"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreCorpse.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreCorpse",
+   "GrahamVR.GrahamVRGoreCorpse|Part",
+   "GrahamVR.GrahamVRGoreCorpse|Limb"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreFX.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreFX",
+   "GrahamVR|GrahamGoreBloodHits",
+   "GrahamVR|GrahamGoreSpurt",
+   "GrahamVR|GrahamGoreHitRelay",
+   "GrahamVR|GrahamGoreBloodPool",
+   "GrahamVR|GrahamGoreOrgan",
+   "GrahamVR|GrahamGoreDebris",
+   "GrahamVR|GrahamGoreOwnedMesh"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreInsideStage.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreInsideStage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreInsides.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreInsides",
+   "GrahamVR.GrahamVRGoreInsides|Src",
+   "GrahamVR.GrahamVRGoreInsides|Buf",
+   "GrahamVR.GrahamVRGoreInsides|Cavity"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreInsidesKit.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreInsidesKit"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreIntestine.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreIntestine"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreLab.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreLab",
+   "GrahamVR.GrahamVRGoreLab|Hold"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreMeshes.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreMeshes"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreProp.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreProp"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreRagdoll.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreRagdoll",
+   "GrahamVR.GrahamVRGoreRagdoll|Limb",
+   "GrahamVR.GrahamVRGoreRagdoll|SeamSkin",
+   "GrahamVR.GrahamVRGoreRagdoll|Seam",
+   "GrahamVR.GrahamVRGoreRagdoll|Cut",
+   "GrahamVR.GrahamVRGoreRagdoll|Fur"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreShowcase.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreShowcase"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreSpine.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreSpine",
+   "GrahamVR|GrahamGoreSpineBone"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreStand.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreStand",
+   "GrahamVR.GrahamVRGoreStand|Part"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRGoreStrings.cs",
+  "types": [
+   "GrahamVR|GrahamVRGoreStrings",
+   "GrahamVR.GrahamVRGoreStrings|Strand",
+   "GrahamVR.GrahamVRGoreStrings|Vert"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Gore/GrahamVRSelfGore.cs",
+  "types": [
+   "GrahamVR|GrahamVRSelfGore",
+   "GrahamVR.GrahamVRSelfGore|Hand"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRLiveCamera.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRLiveCamera",
+   "GrahamVR.Company.GrahamVRLiveCamera|HandState"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenu.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenu"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuAccountPage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuAccountPage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuAvatars.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuAvatars",
+   "GrahamVR.Company|GrahamAvatarView"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuButton.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuCameraPage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuCameraPage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuCodePage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuCodePage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuLeaderboardPage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuLeaderboardPage",
+   "GrahamVR.Company.GrahamVRMenuLeaderboardPage|Row"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuOptionsPage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuOptionsPage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuPage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuPage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuRoomPage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuRoomPage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuSettingsPage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuSettingsPage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuStorePage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuStorePage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuTheme.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuTheme"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuUpdatesPage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuUpdatesPage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRMenuWardrobePage.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuWardrobePage"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/GrahamVRWardrobeCatalog.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRWardrobeCatalog",
+   "GrahamVR.Company.GrahamVRWardrobeCatalog|Item"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/ModMenus/GrahamVRHandFollower.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRHandFollower"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/ModMenus/GrahamVRMenuSnow.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMenuSnow"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/ModMenus/GrahamVRModMenuDisplay.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRModMenuDisplay",
+   "GrahamVR.Company.GrahamVRModMenuDisplay|Button",
+   "GrahamVR.Company.GrahamVRModMenuDisplay|Row"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/ModMenus/GrahamVRMods.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMods",
+   "GrahamVR.Company.GrahamVRMods|MenuItem"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamMenu/ModMenus/GrahamVRPunch.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRPunch"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRATM.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRATM",
+   "GrahamVR.Networking.GrahamVRATM|Pack"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRATMKey.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRATMKey"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRAntennaColour.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRAntennaColour"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRArmHolster.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRArmHolster"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRAwayPanel.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRAwayPanel"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRAwayStatus.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRAwayStatus"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRBlinkController.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRBlinkController"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRBundleInfoPanel.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRBundleInfoPanel"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRCosmeticDetail.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRCosmeticDetail"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRCosmeticToggle.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRCosmeticToggle"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRCosmeticsData.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRCosmeticsData"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRDeviceChecks.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRDeviceChecks"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRDiscordInviteButton.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRDiscordInviteButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRDiscordLink.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRDiscordLink",
+   "GrahamVR.Networking.GrahamVRDiscordLink|Stats",
+   "GrahamVR.Networking.GrahamVRDiscordLink|Body",
+   "GrahamVR.Networking.GrahamVRDiscordLink|Reply"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRIAPButton.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRIAPButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRIAPManager.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRIAPManager",
+   "GrahamVR.Networking.GrahamVRIAPManager|RestorableItem"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRIAPSounds.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRIAPSounds"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRInventory.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRInventory"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRJawMovement.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRJawMovement"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRLODBlendShapes.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRLODBlendShapes"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRLoginPanel.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRLoginPanel"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRMasterHandoff.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRMasterHandoff"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRMetaAuth.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRMetaAuth"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRMetaStore.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRMetaStore"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRModPass.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRModPass",
+   "GrahamVR.Networking.GrahamVRModPass|Header",
+   "GrahamVR.Networking.GrahamVRModPass|Claims"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRNetworkFingers.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRNetworkFingers"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRNetworkManager.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRNetworkManager"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRNetworkPlayer.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRNetworkPlayer",
+   "GrahamVR.Networking.GrahamVRNetworkPlayer|CosmeticSlot",
+   "GrahamVR.Networking.GrahamVRNetworkPlayer|CharacterBody",
+   "GrahamVR.Networking.GrahamVRNetworkPlayer|MaterialTarget"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRNetworkSounds.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRNetworkSounds"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRPlayFab.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRPlayFab"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRPlayerName.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRPlayerName"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRPlayerPool.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRPlayerPool"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRPlayerSpawner.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRPlayerSpawner"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRPooledObject.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRPooledObject"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRRandomBundleStand.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRRandomBundleStand",
+   "GrahamVR.Networking.GrahamVRRandomBundleStand|GambleBundle"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRSceneButton.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRSceneButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRSceneTravelButton.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRSceneTravelButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRScreenFade.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRScreenFade"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRSecureLogin.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRSecureLogin",
+   "GrahamVR.Networking.GrahamVRSecureLogin|ChallengeReply",
+   "GrahamVR.Networking.GrahamVRSecureLogin|LoginBody",
+   "GrahamVR.Networking.GrahamVRSecureLogin|DevLoginBody",
+   "GrahamVR.Networking.GrahamVRSecureLogin|LoginReply"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRSecureLoginSettings.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRSecureLoginSettings"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRStaffTag.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRStaffTag"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRValueSaver.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRValueSaver"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRVoiceQuality.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRVoiceQuality"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamNetworking/GrahamVRVoiceRange.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRVoiceRange"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/GrahamVRWaterDepth.cs",
+  "types": [
+   "GrahamVR|GrahamVRWaterDepth"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Items/GrahamVRDamageable.cs",
+  "types": [
+   "GrahamVR|GrahamVRDamageable",
+   "GrahamVR|GrahamDamage",
+   "GrahamVR|GrahamDamageLink"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Items/GrahamVRGate.cs",
+  "types": [
+   "GrahamVR|GrahamVRGate"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Items/GrahamVRGrabData.cs",
+  "types": [
+   "GrahamVR|GrahamVRGrabData"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Items/GrahamVRGrabPhysics.cs",
+  "types": [
+   "GrahamVR|GrahamVRGrabPhysics"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Items/GrahamVRItemSpawnCube.cs",
+  "types": [
+   "GrahamVR|GrahamVRItemSpawnCube"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Items/GrahamVRLever.cs",
+  "types": [
+   "GrahamVR|GrahamVRLever"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRBundleCatalog.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRBundleCatalog",
+   "GrahamVR.Networking.GrahamVRBundleCatalog|Bundle"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRLaserPointer.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRLaserPointer"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRLauncher.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRLauncher",
+   "GrahamVR.Networking.GrahamVRLauncher|UpdateEntry",
+   "GrahamVR.Networking.GrahamVRLauncher|Card"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRLauncherUpdates.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRLauncherUpdates",
+   "GrahamVR.Networking.GrahamVRLauncherUpdates|Post"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRLoadingAccount.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRLoadingAccount"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRLoadingWardrobe.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRLoadingWardrobe",
+   "GrahamVR.Networking.GrahamVRLoadingWardrobe|Card"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRPokeButton.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRPokeButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRSettingsData.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRSettingsData",
+   "GrahamVR.Networking.GrahamVRSettingsData|SaveOnExit"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRSettingsMenu.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRSettingsMenu",
+   "GrahamVR.Networking.GrahamVRSettingsMenu|Row"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Launcher/GrahamVRSpin.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamVRSpin"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRAi.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRAi"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRAnimSpeed.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRAnimSpeed"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRBludWander.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRBludWander"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRKill.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRKill",
+   "GrahamVR.Bots.GrahamVRKill|Beat",
+   "GrahamVR.Bots.GrahamVRKill|Body",
+   "GrahamVR.Bots.GrahamVRKill+Body|Rest",
+   "GrahamVR.Bots.GrahamVRKill+Body|Dangle",
+   "GrahamVR.Bots.GrahamVRKill+Body|Carried",
+   "GrahamVR.Bots.GrahamVRKill+Body|Ticker"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRMonsterAura.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRMonsterAura"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRMonsterDeathView.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRMonsterDeathView"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRMonsterFix.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRMonsterFix"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRMonsterFootstepSounds.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRMonsterFootstepSounds"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRMonsterGore.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRMonsterGore",
+   "GrahamVR.Bots.GrahamVRMonsterGore|Limb",
+   "GrahamVR.Bots.GrahamVRMonsterGore|Pose",
+   "GrahamVR.Bots|GrahamMonsterHitbox",
+   "GrahamVR.Bots|GrahamMonsterPiece"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRMonsterGoreData.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRMonsterGoreData",
+   "GrahamVR.Bots.GrahamVRMonsterGoreData|Cut"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRMonsterNavMesh.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRMonsterNavMesh"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRMonsterSoak.cs",
+  "types": [
+   "GrahamVR.Bots|GrahamVRMonsterSoak",
+   "GrahamVR.Bots.GrahamVRMonsterSoak|Wound"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Monsters/GrahamVRTalk.cs",
+  "types": [
+   "GrahamVR|GrahamVRTalk"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRContinuousMovementPhysics.cs",
+  "types": [
+   "GrahamVR|GrahamVRContinuousMovementPhysics"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRCrouch.cs",
+  "types": [
+   "GrahamVR|GrahamVRCrouch"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRFallRespawn.cs",
+  "types": [
+   "GrahamVR|GrahamVRFallRespawn"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRFingerPoser.cs",
+  "types": [
+   "GrahamVR|GrahamVRFingerPoser",
+   "GrahamVR.GrahamVRFingerPoser|HandBones",
+   "GrahamVR.GrahamVRFingerPoser|Joint",
+   "GrahamVR.GrahamVRFingerPoser|PosedHand"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRFollowXPosition.cs",
+  "types": [
+   "GrahamVR|GrahamVRFollowXPosition"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRHandController.cs",
+  "types": [
+   "GrahamVR|GrahamVRHandController"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRLocalPlayer.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRLocalPlayer"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVROfflineRig.cs",
+  "types": [
+   "GrahamVR|GrahamVROfflineRig"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVROfflineRigColourLoader.cs",
+  "types": [
+   "GrahamVR|GrahamVROfflineRigColourLoader"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRPCInput.cs",
+  "types": [
+   "GrahamVR|GrahamVRPCInput"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRPMlocationFix.cs",
+  "types": [
+   "GrahamVR|GrahamVRPMlocationFix"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRPhysicsRig.cs",
+  "types": [
+   "GrahamVR|GrahamVRPhysicsRig"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Player/GrahamVRTurn.cs",
+  "types": [
+   "GrahamVR|GrahamVRTurn"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Props/GrahamVRBreakableWindow.cs",
+  "types": [
+   "GrahamVR|GrahamVRBreakableWindow",
+   "GrahamVR.GrahamVRBreakableWindow|PendingShatter"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Props/GrahamVRGlassDirector.cs",
+  "types": [
+   "GrahamVR|GrahamVRGlassDirector"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Props/GrahamVRGlassShard.cs",
+  "types": [
+   "GrahamVR|GrahamVRGlassShard",
+   "GrahamVR|GrahamGlassShardTrigger"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Props/GrahamVRSeat.cs",
+  "types": [
+   "GrahamVR|GrahamVRSeat",
+   "GrahamVR.GrahamVRSeat|Saved",
+   "GrahamVR.GrahamVRSeat|Prompt"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Quests/GrahamVRQuestBoard.cs",
+  "types": [
+   "GrahamVR.Quests|GrahamVRQuestBoard"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Quests/GrahamVRQuestClaimButton.cs",
+  "types": [
+   "GrahamVR.Quests|GrahamVRQuestClaimButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Quests/GrahamVRQuests.cs",
+  "types": [
+   "GrahamVR.Quests|GrahamVRQuests",
+   "GrahamVR.Quests.GrahamVRQuests|Quest",
+   "GrahamVR.Quests.GrahamVRQuests|NoticeRunner"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Rendering/GrahamVRSceneLightmaps.cs",
+  "types": [
+   "GrahamVR|GrahamVRSceneLightmaps"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Rendering/GrahamVRVRRenderScaleAdjuster.cs",
+  "types": [
+   "GrahamVR|GrahamVRVRRenderScaleAdjuster"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxCombat.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxMelee",
+   "GrahamVR|GrahamVRSandboxPlayerHitbox",
+   "GrahamVR|GrahamVRSandboxSelfHit",
+   "GrahamVR|GrahamVRSandboxCombat",
+   "GrahamVR.GrahamVRSandboxCombat|HandState",
+   "GrahamVR.GrahamVRSandboxCombat|Heal",
+   "GrahamVR.GrahamVRSandboxCombat|Number"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxCombatForces.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxCombat",
+   "GrahamVR.GrahamVRSandboxCombat|Arm"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxDayNight.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxDayNight"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxDeathView.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxDeathView"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxMeleeWeapon.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxMeleeWeapon"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxMonster.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxMonster",
+   "GrahamVR|GrahamVRSandboxPatrol"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxNpc.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxNpc",
+   "GrahamVR.GrahamVRSandboxNpc|Line",
+   "GrahamVR.GrahamVRSandboxNpc|Voice"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxNpcMoves.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxNpc"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxSafeZone.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxSafeZone"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxSpawner.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxSpawner",
+   "GrahamVR.GrahamVRSandboxSpawner|Entry",
+   "GrahamVR.GrahamVRSandboxSpawner|CardUi"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxStains.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxStains",
+   "GrahamVR.GrahamVRSandboxStains|Mark",
+   "GrahamVR.GrahamVRSandboxStains|Body"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxTear.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxTear",
+   "GrahamVR|GrahamVRSandboxHeldPart"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxTeleportButton.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxTeleportButton"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxVape.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxVape"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Sandbox/GrahamVRSandboxVote.cs",
+  "types": [
+   "GrahamVR|GrahamVRSandboxVote"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Scrap/GrahamVRMonsterTracker.cs",
+  "types": [
+   "GrahamVR.Scrap|GrahamVRMonsterTracker"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Scrap/GrahamVRNetGrabbable.cs",
+  "types": [
+   "GrahamVR.Scrap|GrahamVRNetGrabbable"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Scrap/GrahamVRScrap.cs",
+  "types": [
+   "GrahamVR.Scrap|GrahamVRScrap"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Scrap/GrahamVRScrapIntake.cs",
+  "types": [
+   "GrahamVR.Scrap|GrahamVRScrapIntake"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Scrap/GrahamVRScrapMachine.cs",
+  "types": [
+   "GrahamVR.Scrap|GrahamVRScrapMachine",
+   "GrahamVR.Scrap.GrahamVRScrapMachine|Offer",
+   "GrahamVR.Scrap.GrahamVRScrapMachine|Slot",
+   "GrahamVR.Scrap.GrahamVRScrapMachine|Tab"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Scrap/GrahamVRScrapRecycler.cs",
+  "types": [
+   "GrahamVR.Scrap|GrahamVRScrapRecycler"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Scrap/GrahamVRScrapWallet.cs",
+  "types": [
+   "GrahamVR.Scrap|GrahamVRScrapWallet"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Scrap/GrahamVRToyForklift.cs",
+  "types": [
+   "GrahamVR.Scrap|GrahamVRToyForklift"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/UI/GrahamVRFreeHatBoard.cs",
+  "types": [
+   "GrahamVR|GrahamVRFreeHatBoard",
+   "GrahamVR.GrahamVRFreeHatBoard|Relay"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/UI/GrahamVRProximityCanvas.cs",
+  "types": [
+   "GrahamVR.Interface|GrahamVRProximityCanvas"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/UI/GrahamVRPurchaseNotice.cs",
+  "types": [
+   "GrahamVR|GrahamVRPurchaseNotice",
+   "GrahamVR.GrahamVRPurchaseNotice|Card"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Vehicles/GrahamVRForklift.cs",
+  "types": [
+   "GrahamVR|GrahamVRForklift"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Vehicles/GrahamVRForkliftLevers.cs",
+  "types": [
+   "GrahamVR|GrahamVRForkliftLevers",
+   "GrahamVR.GrahamVRForkliftLevers|Lever"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Vehicles/GrahamVRForkliftSeat.cs",
+  "types": [
+   "GrahamVR|GrahamVRForkliftSeat",
+   "GrahamVR.GrahamVRForkliftSeat|Saved"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Vehicles/GrahamVRForkliftUI.cs",
+  "types": [
+   "GrahamVR|GrahamVRForkliftUI",
+   "GrahamVR.GrahamVRForkliftUI|SegBar",
+   "GrahamVR.GrahamVRForkliftUI|Gears"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRDestroyDelay.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRDestroyDelay"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRExplosionForce.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRExplosionForce"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRGrappler.cs",
+  "types": [
+   "GrahamVR|GrahamVRGrappler"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRGunData.cs",
+  "types": [
+   "GrahamVR|GrahamVRGunData"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRImpactSound.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRImpactSound"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRLightCull.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRLightCull"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRMolotovCollision.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRMolotovCollision"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRProjectile.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRProjectile"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRSnowCannon.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRSnowCannon"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRSnowFX.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRSnowFX",
+   "GrahamVR.Company.GrahamVRSnowFX|Look",
+   "GrahamVR.Company.GrahamVRSnowFX|Ball",
+   "GrahamVR.Company.GrahamVRSnowFX|Mound"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRSnowHands.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRSnowHands",
+   "GrahamVR.Company.GrahamVRSnowHands|Hand"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/GrahamVRSnowedOn.cs",
+  "types": [
+   "GrahamVR|GrahamVRSnowedOn",
+   "GrahamVR.GrahamVRSnowedOn|Shell"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/Guns/GrahamVRBulletEffects.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRBulletEffects",
+   "GrahamVR.Company.GrahamVRBulletEffects|DecalFader"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weapons/Guns/GrahamVRGun.cs",
+  "types": [
+   "GrahamVR.Company|GrahamVRGun",
+   "GrahamVR.Company.GrahamVRGun|SurfaceEffect",
+   "GrahamVR.Company.GrahamVRGun|Streak"
+  ]
+ },
+ {
+  "path": "Assets/TUBBY_PROJECT/Scripts/Weather/GrahamVRWeatherBall.cs",
+  "types": [
+   "GrahamVR.Networking|GrahamWeather",
+   "GrahamVR.Networking|GrahamVRWeatherBall"
+  ]
+ },
+ {
+  "path": "Assets/TubbyBoards/Scripts/GrahamVRTubbyVersionText.cs",
+  "types": [
+   "GrahamVR|GrahamVRTubbyVersionText"
+  ]
+ },
+ {
+  "path": "Assets/TubbyBoards/Scripts/GrahamVRUIFadeByDistance.cs",
+  "types": [
+   "GrahamVR|GrahamVRUIFadeByDistance"
+  ]
+ }
+]

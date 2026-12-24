@@ -1,0 +1,20 @@
+# Unity generated
+Tubby/Library/
+Tubby/Temp/
+Tubby/Logs/
+Tubby/obj/
+Tubby/UserSettings/
+Tubby/MemoryCaptures/
+*.csproj
+*.sln
+# Evidence from the shipped build: large, kept on disk only; each folder's README is tracked
+Recovered/*/*
+!Recovered/*/README.md
+# Local
+Logs/
+Scratch/
+# Main Scene lightmaps over GitHub's 100 MB limit: on the original PC only (Docs/Known-Issues.md)
+/Tubby/Assets/TUBBY_PROJECT/Scenes/Main Scene/Main Scene_LM0_L0.texture2D
+/Tubby/Assets/TUBBY_PROJECT/Scenes/Main Scene/Main Scene_LM0_L0.texture2D.meta
+/Tubby/Assets/TUBBY_PROJECT/Scenes/Main Scene/Main Scene_LMA1_L0.texture2D
+/Tubby/Assets/TUBBY_PROJECT/Scenes/Main Scene/Main Scene_LMA1_L0.texture2D.meta

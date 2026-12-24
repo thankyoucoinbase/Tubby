@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01ccfebd8aabd55f415ee707d5f523a4, type: 3}
+  m_Name: GoreAssets
+  m_EditorClassIdentifier:
+  bloodParticle: {fileID: 2100000, guid: 3c8b6035ea02fe8867beb3ce85fea35e, type: 2}
+  bloodMist: {fileID: 2100000, guid: 7a6df0614f324a74b7cc9d806d06cfa2, type: 2}
+  skinBlood: {fileID: 2800000, guid: cd63ae18fd16a2357a46db99e914e7dc, type: 3}
+  bloodSplat: {fileID: 2100000, guid: 24b44df88e7f4cb071c634ebb36e496a, type: 2}
+  bloodDecal: {fileID: 2100000, guid: 5c26c486779c1c5f06a98a6eea5f9559, type: 2}
+  meat: {fileID: 2100000, guid: b4369b7558386c7a78450b43df8ed9b6, type: 2}
+  poo: {fileID: 2100000, guid: d8fbc5dca9f949ba3fbeefe6b9609fb6, type: 2}
+  bone: {fileID: 2100000, guid: 11071cd5137387e6fdd5e633c1560ec5, type: 2}
+  intestine: {fileID: 2100000, guid: ae874d1aead9b24ff6675a0d0c9d0dc7, type: 2}
+  spineSlices:
+  - {fileID: 4300000, guid: b3f64a227f0a9cf3dda9c850c99940fa, type: 2}
+  - {fileID: 4300000, guid: 7620b5a4221eee6941b2a281d127846d, type: 2}
+  - {fileID: 4300000, guid: 9f870494006bf78246f6cbcf71f6f4f0, type: 2}
+  - {fileID: 4300000, guid: 6956feaa7d18818fdb84ccd5c03a6e7c, type: 2}
+  - {fileID: 4300000, guid: e84cd378d8d927aa2ab47bc7c20654f4, type: 2}
+  - {fileID: 4300000, guid: 77740e5f864de4c29cfcd84309b8c28e, type: 2}
+  - {fileID: 4300000, guid: 0fe9353643de04977d65689a7e3fcb4a, type: 2}
+  - {fileID: 4300000, guid: 0a9d82f2ef0f5d8f3fcf48f541c7aeb8, type: 2}
+  - {fileID: 4300000, guid: 8282b79dc19dab0fc0d4924fd8237d85, type: 2}
+  - {fileID: 4300000, guid: e0bbb4d5f8a897e673940874b2df50e2, type: 2}
+  spineMaterial: {fileID: 2100000, guid: b73e0660592f67d8ec46272a5eee6193, type: 2}
+  organs:
+  - {fileID: 4300000, guid: 5b320d3de4b8673fba2556126b165055, type: 2}
+  - {fileID: 4300000, guid: 719bcec0a2e338e1846763a3e8ac2421, type: 2}
+  - {fileID: 4300000, guid: 50f39e1046612d40814570ca69102067, type: 2}
+  - {fileID: 4300000, guid: 4cccd762ca0ef8998a3479d97eaa03d2, type: 2}
+  - {fileID: 4300000, guid: d05edf3f361b6ff556510b24fac61e00, type: 2}
+  - {fileID: 4300000, guid: 2acfb7ef6a714326760c5eead03e3570, type: 2}
+  - {fileID: 4300000, guid: 45fe9be75bb7aef3dde62c14708a8b29, type: 2}
+  organMaterial: {fileID: 2100000, guid: d84eb107d8d03a6b631e64b9ac242ff5, type: 2}
+  boneEnd: {fileID: 4300000, guid: 5b9e6da6852a1bdeca1989f58a87b1a8, type: 2}
+  lods:
+  - {fileID: 4300000, guid: 973de3ef3b25a16880b724b65b654bf6, type: 2}
+  - {fileID: 4300000, guid: a1dcfacbe825f3761b4986fc4bb25c48, type: 2}
+  - {fileID: 4300000, guid: 0deb23382ac57cdae816299cd837d8f3, type: 2}
+  - {fileID: 4300000, guid: 049d210438a0e6758c4589f876bafcc7, type: 2}
+  - {fileID: 4300000, guid: 9369c2ff0f47315afa63ba02307aff75, type: 2}
+  - {fileID: 4300000, guid: 4633d04dd9c54b0dd16ee7d4250007f8, type: 2}
+  - {fileID: 4300000, guid: ea807e5cd9b0ebdf83254166c9e73e86, type: 2}
+  - {fileID: 4300000, guid: eccc86214f6d740ea49ba66b4766194b, type: 2}
+  - {fileID: 4300000, guid: 9c61c1f13b53afe637f7e9839481ac55, type: 2}
+  - {fileID: 4300000, guid: 8e8320ed86af328b22bfc28f25e3f8ae, type: 2}
+  - {fileID: 4300000, guid: efb7ced74c2ccac493f7345e139a2b3d, type: 2}
+  - {fileID: 4300000, guid: 5c723e09d8af3cce5388d44b0d5287bd, type: 2}
+  - {fileID: 4300000, guid: 2222bf62c88a2d74cac6efdd7caae8ab, type: 2}
+  - {fileID: 4300000, guid: b1ec967cb5f21793a80922cd6a72cd8a, type: 2}
+  - {fileID: 4300000, guid: a934998f336619a49d1b214c18e5b47c, type: 2}
+  - {fileID: 4300000, guid: 40d695e4785e59921d5ed8957558eadc, type: 2}
+  - {fileID: 4300000, guid: e2a69da4fd88b86c2b48e6c5e6db65d2, type: 2}
+  - {fileID: 4300000, guid: a10b86a1d7e9f7358a3ee9c90b607bc4, type: 2}
+  - {fileID: 4300000, guid: 24d214ee26fc25f6d83e27238b819f10, type: 2}
+  - {fileID: 4300000, guid: b31461cf6f776086920893870eb28d25, type: 2}
+  - {fileID: 4300000, guid: 452354c4f80ffd7836d76de0c9b07530, type: 2}
+  - {fileID: 4300000, guid: 669b27cdc70a3a5628174a03cdeace5a, type: 2}
+  - {fileID: 4300000, guid: b201f932abbb4395b2490a53ce762bd4, type: 2}
+  - {fileID: 4300000, guid: 6fdb73b104ec7ec8fd194865bd93df3c, type: 2}
+  - {fileID: 4300000, guid: 7c1e27ff894c5fa69822afb9f03c02e9, type: 2}
+  - {fileID: 4300000, guid: 64fac7bc911db84989147081592b27f8, type: 2}
+  - {fileID: 4300000, guid: 4dc68be8ec15853fae2b5c1e78be9a75, type: 2}
+  - {fileID: 4300000, guid: 524ca25bec7ea64fd87273f6d8305995, type: 2}
+  - {fileID: 4300000, guid: 779b7018fbc4d32a1490824746ff98c5, type: 2}
+  - {fileID: 4300000, guid: 47e75362e4b5a67581741cd7042f75d3, type: 2}
+  - {fileID: 4300000, guid: 775d449b044870e94f61cf15c956e71c, type: 2}
+  - {fileID: 4300000, guid: 1534f8bc1190f71e77b32d3ad8b83ee8, type: 2}
+  - {fileID: 4300000, guid: 80effe01294653c1b7c7f5284dc6b65f, type: 2}
+  - {fileID: 4300000, guid: 40df2c0d9e30cac7bd2fd49154600bf1, type: 2}
+  - {fileID: 4300000, guid: 0bd24110cd42f10ac0e04c19ab166ab8, type: 2}
+  - {fileID: 4300000, guid: e64bc656257fbdb534652e403d5a3611, type: 2}
+  cutCap: {fileID: 2100000, guid: 381f7ddf1ce3b9e75d13f7f5adbe7254, type: 2}
+  strand: {fileID: 2100000, guid: eacb2488f1c0d96075c98905113eef85, type: 2}
+  bloodField: {fileID: 4800000, guid: 0acd0282c49559b0003cc62da486ed89, type: 3}
+  lining: {fileID: 4800000, guid: 6b389ae069af9dade7125152195b9fea, type: 3}
+  tear:
+  - {fileID: 8300000, guid: 0e0eaf90e0cfa1520a27ef4f88e88370, type: 3}
+  - {fileID: 8300000, guid: 90449ffaa97af3fb538c4da7b3f71cf5, type: 3}
+  - {fileID: 8300000, guid: e2325f9ddf34e74b2e2b14a8931834fd, type: 3}
+  - {fileID: 8300000, guid: 821b3335ded8b920e6e9c4813c7d2f36, type: 3}
+  - {fileID: 8300000, guid: d0d692d6cc890b1ec6e85390c7bffc8c, type: 3}
+  - {fileID: 8300000, guid: c42ed0885cec50ce93939d97bb1ac536, type: 3}
+  - {fileID: 8300000, guid: 1c8b6ec1ccabb63ec0bbc627e6c7544b, type: 3}
+  - {fileID: 8300000, guid: 098e47158b35a777f382b0dcde2c48a4, type: 3}
+  - {fileID: 8300000, guid: 040b994485c7d6ed69d7f4ecadce2bcb, type: 3}
+  bone_:
+  - {fileID: 8300000, guid: 4a9807d89ba018481bed5b917042e00c, type: 3}
+  - {fileID: 8300000, guid: e63603afc1f45ee55109e54599ece628, type: 3}
+  - {fileID: 8300000, guid: b1ecdd8f31c05b20ba7587f46516926b, type: 3}
+  - {fileID: 8300000, guid: e207b3a126bc35ed541b9dc5769a5332, type: 3}
+  - {fileID: 8300000, guid: dea8ef7235f22da11a52f6b697b81aa0, type: 3}
+  - {fileID: 8300000, guid: 4946fabe5682b09a8d8c3aaa395af99b, type: 3}
+  squelch:
+  - {fileID: 8300000, guid: a70bc23c27fd200053de3139fceed124, type: 3}
+  - {fileID: 8300000, guid: fa3d812d78838494854d7c14afa51248, type: 3}
+  - {fileID: 8300000, guid: 4fb872ac7ec2677c7ecdc0d121b2e6df, type: 3}
+  - {fileID: 8300000, guid: 7739e29ef6814e36b1d434d27f9c22a8, type: 3}
+  - {fileID: 8300000, guid: 742dd6b9a9305d3a6817bd4b9b4b2dae, type: 3}
+  - {fileID: 8300000, guid: 25fae1242e43e3e90a34e1e2a31b29c7, type: 3}
+  - {fileID: 8300000, guid: c3f86bbc0463322d2e4f7dc61ff43b6a, type: 3}
+  - {fileID: 8300000, guid: 78e8231ff2dd363e2aed31cc04e806fa, type: 3}
+  blood:
+  - {fileID: 8300000, guid: 7e3a747d984e418cd50a874b9834f948, type: 3}
+  - {fileID: 8300000, guid: 5b1b6c393bc4b59e66981d3ef9a4b9ed, type: 3}
+  - {fileID: 8300000, guid: bbf1bb4076f5a786524e8dbbbf4add14, type: 3}
+  splat:
+  - {fileID: 8300000, guid: b36a5fa8dfee5b3b0f31c3086b8feb79, type: 3}
+  - {fileID: 8300000, guid: 00c122211256c2e55fec2e947a6c2d88, type: 3}
+  - {fileID: 8300000, guid: 46edfe9b433b75b25461a8bbae5a2546, type: 3}
+  guts:
+  - {fileID: 8300000, guid: 8c4039366ff4e537fb937faf41411439, type: 3}
+  - {fileID: 8300000, guid: cfaca39a18ccdf62c0fa17ed4485857f, type: 3}
+  - {fileID: 8300000, guid: 3a7774ad7f03aa74c4aa911e0a6a2e4f, type: 3}
+  - {fileID: 8300000, guid: 7b63a6dddd5a8ddb5193e4cf142e1a78, type: 3}
+  pull:
+  - {fileID: 8300000, guid: 4bd7c43bb0241292a6e12f6a08f21959, type: 3}
+  - {fileID: 8300000, guid: 67da675481dd584555a950bb42b886b2, type: 3}
+  - {fileID: 8300000, guid: fef9ba1e83ac136559ab6471946ce9f5, type: 3}

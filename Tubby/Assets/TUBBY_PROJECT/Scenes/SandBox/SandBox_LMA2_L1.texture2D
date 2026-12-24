@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &2800000
+Texture2D:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SandBox_LMA2_L1
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 1
+  m_Width: 16
+  m_Height: 16
+  m_CompleteImageSize: 256
+  m_MipsStripped: 0
+  m_TextureFormat: 48
+  m_MipCount: 1
+  m_IsReadable: 0
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 0
+  m_MipmapLimitGroupName:
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 0
+  m_PlatformBlob:
+  image data: 256
+  _typelessdata: df05ad70551d96cbbf25b967d90e4008df05a570559f8f2c9a3bc9bfccf3540551901307f3a7ac6ab5ced41aa0c58356df051f117a3f0b625d1bc729392ecefbdf05a38e55a517c171449c56e3d8a273cd0749a9ab072240f2a75254a7c2745a42f016d0f50f69067666551f0056ffff42701250762bf1cf4e75df157f750000df25d967c43586f171a84b83f7bee2fb2106c92da315beae72992f0402081146df059f0fdda216f1f3c06e46717ac1f1df059ff8249d8ff7352e45d127669fc2df052fb78a234c3d8a7e65751fc7791c42b00343de6cf13d9af66ea26bffaa08df05d9695fd14ac792576daea9acc620df05ab5436a5141201c489d37e7fda7e
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path:

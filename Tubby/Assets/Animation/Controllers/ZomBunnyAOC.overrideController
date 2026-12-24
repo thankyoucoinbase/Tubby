@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ZomBunnyAOC
+  m_Controller: {fileID: 9100000, guid: b9f0c629440213c38ae0cc7a4e51e2e7, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 0cfdb7d63c84aba8832f19c3e8e3d802, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e4e010faed8cedf5f7eb3f53ddfe6f99, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1fa11ee2662c1a8cdfac89ba4a7eb9c6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 72c8230b76a82a626d3d34cd628915bb, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 3b6a942b664daa4d68c69e1797a90ecb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f6eb5212534715ee82beec1cc11d51d2, type: 2}

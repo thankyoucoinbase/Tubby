@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8575d394f64b61f4d06597f79f50d7d5, type: 3}
+  m_Name: GoreInsidesKit
+  m_EditorClassIdentifier:
+  meshes:
+  - {fileID: 4300000, guid: 29e86efc502fa6d5ab9243a4d484783d, type: 2}
+  - {fileID: 4300000, guid: dd0fc5c8a3891de2b3f9dabe0a75923e, type: 2}
+  - {fileID: 4300000, guid: eabc86ba2b7978ffe23be11719e70d9b, type: 2}
+  - {fileID: 4300000, guid: af3b9ad89d3db4611665cc9136a9d083, type: 2}
+  - {fileID: 4300000, guid: 7804238ba35824d9197a93cf6b5c9549, type: 2}
+  - {fileID: 4300000, guid: 09cf8496f113d1537d879c140e60661e, type: 2}
+  - {fileID: 4300000, guid: 338fedb98789717f7c61a27a3f51303d, type: 2}
+  - {fileID: 4300000, guid: a63ba39ea768c26a086a078734b2eb00, type: 2}
+  - {fileID: 4300000, guid: ea1dc6948a6881ffde30ede5a3a548df, type: 2}
+  - {fileID: 4300000, guid: 8d09112a24db21f99c9930c4cbcb4a85, type: 2}
+  - {fileID: 4300000, guid: ca185a2fabb4cc79d45398a1664e1369, type: 2}
+  - {fileID: 4300000, guid: fe36ad0c9f330eddf567606cfcceef6e, type: 2}
+  - {fileID: 4300000, guid: f7deb7aedc6d7b9f696cc5422bee4882, type: 2}
+  - {fileID: 4300000, guid: 27b2564830c1b769acdc3c7526ea1129, type: 2}
+  - {fileID: 4300000, guid: 88d7472e0229f2cf31eb0d2fa304ea33, type: 2}
+  - {fileID: 4300000, guid: 291f8626ebab251ac2952da5c2087285, type: 2}
+  - {fileID: 4300000, guid: adb7ad64ebddffc580b3c71d58857f7c, type: 2}
+  - {fileID: 4300000, guid: 2cfd4c13c77631020efb1927d45fdc65, type: 2}
+  - {fileID: 4300000, guid: 1886880c842c6080574f314ca56fee96, type: 2}
+  - {fileID: 4300000, guid: 3e33c5b923bb5caedc8805037e98915d, type: 2}
+  - {fileID: 4300000, guid: b16f67e74fb94658feb4e43ef5a445fb, type: 2}
+  - {fileID: 4300000, guid: 85d0177c2d75c76594867ac7239f8cb1, type: 2}
+  - {fileID: 4300000, guid: a0b7aaa4df1ec6a0bf29e122863f5066, type: 2}
+  - {fileID: 4300000, guid: e4182f37a02669a9f6c7ba7e094a9c99, type: 2}
+  - {fileID: 4300000, guid: 5e822081116570eca6d7d8c157a46a8f, type: 2}
+  - {fileID: 4300000, guid: 5af2561b9b88e8b8a46d8d8a913f7e63, type: 2}
+  - {fileID: 4300000, guid: 51d0c31acf193ad8169bdc8f0475608d, type: 2}
+  flesh: {fileID: 2100000, guid: f417ad429a22b2e04b98b7d262d81295, type: 2}
+  wall: {fileID: 2100000, guid: 9f33118e9989e9bfd1b05a4690305a47, type: 2}
+  axis:
+    e00: -1
+    e01: -0
+    e02: -0
+    e03: -0
+    e10: -0
+    e11: -0
+    e12: -1
+    e13: -0
+    e20: 0
+    e21: 1
+    e22: 0
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
