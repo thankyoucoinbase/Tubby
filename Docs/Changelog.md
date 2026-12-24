@@ -10,3 +10,7 @@
 - Static batches decombined in place: BTM 266 renderers, Main Scene 495; BTM renders match before/after.
 - Repository organized: project folder `ExportedProject` renamed `Tubby`, evidence under `Recovered/`, 327 scripts
   moved to the developer's original paths, validator and pre-commit hook.
+- Main Scene lightmaps `LM0_L0` and `LMA1_L0` stored in Unity's binary format (67 MB instead of 134 MB as text,
+  pixel data byte-identical, same GUID) so they fit in plain git (`Tubby/Assets/Editor/Recovery/BinaryAssetWriter.cs`).
+- `Graham Company/Tubby Fur` rewritten as clean source on the real BakeryStandard (`TubbyFur.cginc`); all 353 sampled
+  shipped programs GPU-identical, render state identical.
