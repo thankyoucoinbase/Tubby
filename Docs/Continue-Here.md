@@ -5,7 +5,7 @@ Game: **Tubby VR** by Graham (`com.Graham.TubbyVR`, version code 15). Unity 6000
 LCK 1.4.7, Bakery (newer than any package), OPS Obfuscator. Input: `C:\Users\jacob\Downloads\Quest Builds\com.Graham.TubbyVR-15\`.
 
 ## Where things are
-- Unity project `Tubby/`; local git in this folder (not pushed, no GitHub repo yet).
+- Unity project `Tubby/`; GitHub: private thankyoucoinbase/Tubby (main).
 - Evidence `Recovered/` (on disk only): recovery output `Recovered/Export`, game assemblies, replaced ripped copies.
   Pipeline output (metadata, libil2cpp.so, IDA bundle): `D:\Work\Tubby\recovery`.
 - Layout: `Docs/Reference/Directory-Structure.md`; original paths: `Docs/Reference/Original-Structure.md`.
