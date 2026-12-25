@@ -17,3 +17,6 @@
 - `GrahamVR/Glass`, `Window Glass` and `Present` rewritten as clean source (Present on the real Bakery.cginc):
   0.16/0.68/11.5 MB -> 6/18/15 KB; Vulkan and D3D compile, GPU-equivalent to the shipped tier-2 programs, render state
   identical. Tier-1 programs (simpler mobile lighting) are not reproduced by this project's tier settings.
+- `GrahamVR/Merry Minty` (9.1 MB -> 8 KB, Standard surface shader) and `Graham Company/AnotherWaterShader` (3.6 MB ->
+  21 KB, built-in Lit on UnityCG) rewritten as clean source; Minty SAME on all 296 shipped programs on both tiers, Water
+  SAME or within harness noise; render state identical. All shaders that failed to compile are now replaced.
