@@ -14,7 +14,7 @@ LCK 1.4.7, Bakery (newer than any package), OPS Obfuscator. Input: `C:\Users\jac
 - Export clean against the build; developer IDs blanked (validator checks them); editor-only offline guard
   (`TUBBY_ALLOW_ONLINE=1` to allow).
 - One-to-one rebuild of every stub (1,890 methods); real Photon/PlayFab/LCK SDKs; real Bakery shaders. 0 compile errors
-  (last check after the SDK swap; rerun after the reorganization below).
+  (rechecked after the reorganization: 0 errors).
 - Static batches decombined in place (BTM, Main Scene); BTM before/after renders match.
 - Organized 2026-12-24: project folder renamed `Tubby`, evidence under `Recovered/`, 327 scripts at the developer's
   original paths (from the build's script path table), `Tools/Validation/validate_repo.py` 0 errors, pre-commit hook.
