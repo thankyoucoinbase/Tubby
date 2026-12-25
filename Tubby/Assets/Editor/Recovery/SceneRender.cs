@@ -41,6 +41,9 @@ public static class SceneRender
         Directory.CreateDirectory(outDir);
         // -renderScene <name> limits the run to one scene (each scene in its own process keeps memory low).
         var args = System.Environment.GetCommandLineArgs();
+        // -mipLimit <n> drops the top n texture mips so big scenes render under a 4 GB memory cap (renders get softer).
+        int mipArg = System.Array.IndexOf(args, "-mipLimit");
+        if (mipArg >= 0 && mipArg + 1 < args.Length) QualitySettings.globalTextureMipmapLimit = int.Parse(args[mipArg + 1]);
         int ai = System.Array.IndexOf(args, "-renderScene");
         var scenes = ai >= 0 && ai + 1 < args.Length ? Scenes.Where(s => Path.GetFileNameWithoutExtension(s) == args[ai + 1]).ToArray() : Scenes;
         foreach (var path in scenes)

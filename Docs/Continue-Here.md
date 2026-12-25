@@ -19,14 +19,13 @@ LCK 1.4.7, Bakery (newer than any package), OPS Obfuscator. Input: `C:\Users\jac
 - Organized 2026-12-24: project folder renamed `Tubby`, evidence under `Recovered/`, 327 scripts at the developer's
   original paths (from the build's script path table), `Tools/Validation/validate_repo.py` 0 errors, pre-commit hook.
 
-## In progress
-- Clean-source rewrites of the shaders that fail to compile, GPU-verified with the shadercheck harness (brief
-  `D:\Work\Tubby\SHADER-BRIEF.md`, scratch `D:\Work\Tubby\sc-*`, heavy runs serialized by `D:\Work\Tubby\unity_lock.py`):
-  Tubby Fur; Present + Glass + Window Glass; Merry Minty + AnotherWaterShader. Present/Window Glass edits are in the
-  working tree, not committed until verified.
+## Visuals
+- All six shaders that failed to compile are rewritten as clean source and GPU-verified (Tubby Fur, Glass, Window
+  Glass, Present on real Bakery source; Merry Minty; AnotherWaterShader). All 4 scenes render with 0 broken shaders
+  (`Docs/Reports/Visuals/Renders/`; BTM and Main Scene need `-mipLimit 1`/`2` to stay under the 4 GB cap).
 
 ## Next
-- Install and commit the shader rewrites, re-render all 4 scenes, check the BAKERY_TRIPLESH material.
+- Check the BAKERY_TRIPLESH material; compare renders with game screenshots once the owner sends some.
 - Open issues: `Docs/Known-Issues.md` (TMP blocks in renders, no game screenshots yet, code TODO(recon)s).
 - Unity refills `DevAgentSettings.accessToken` on every open: blank it before each commit (the validator blocks it). It is in the local-only `pre-github` history
   branch, which must never be pushed. GitHub: private thankyoucoinbase/Tubby (main).
