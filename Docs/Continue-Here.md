@@ -25,7 +25,7 @@ LCK 1.4.7, Bakery (newer than any package), OPS Obfuscator. Input: `C:\Users\jac
   (`Docs/Reports/Visuals/Renders/`; BTM and Main Scene need `-mipLimit 1`/`2` to stay under the 4 GB cap).
 
 ## Next
-- Check the BAKERY_TRIPLESH material; compare renders with game screenshots once the owner sends some.
+- Compare renders with game screenshots once the owner sends some.
 - Open issues: `Docs/Known-Issues.md` (TMP blocks in renders, no game screenshots yet, code TODO(recon)s).
 - Unity refills `DevAgentSettings.accessToken` on every open: blank it before each commit (the validator blocks it). It is in the local-only `pre-github` history
   branch, which must never be pushed. GitHub: private thankyoucoinbase/Tubby (main).

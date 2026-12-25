@@ -20,3 +20,7 @@
 - `GrahamVR/Merry Minty` (9.1 MB -> 8 KB, Standard surface shader) and `Graham Company/AnotherWaterShader` (3.6 MB ->
   21 KB, built-in Lit on UnityCG) rewritten as clean source; Minty SAME on all 296 shipped programs on both tiers, Water
   SAME or within harness noise; render state identical. All shaders that failed to compile are now replaced.
+- BAKERY_TRIPLESH checked: only `BackroomsCeilling` (BTM) enables it (145 others just store `_BAKERY_TRIPLESH: 0`),
+  every scene has `tripleSH: 0`, and in the shipped Bakery/Standard all 1,152 TRIPLESH keyword sets of that material
+  share their program with the set without it (no other pass declares it). The real Bakery shader, which lacks the
+  keyword, therefore runs the shipped code. `BAKERY_MODE_*` keywords on 4 materials are not in the shipped shader at all.
