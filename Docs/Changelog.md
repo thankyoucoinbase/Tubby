@@ -14,3 +14,6 @@
   pixel data byte-identical, same GUID) so they fit in plain git (`Tubby/Assets/Editor/Recovery/BinaryAssetWriter.cs`).
 - `Graham Company/Tubby Fur` rewritten as clean source on the real BakeryStandard (`TubbyFur.cginc`); all 353 sampled
   shipped programs GPU-identical, render state identical.
+- `GrahamVR/Glass`, `Window Glass` and `Present` rewritten as clean source (Present on the real Bakery.cginc):
+  0.16/0.68/11.5 MB -> 6/18/15 KB; Vulkan and D3D compile, GPU-equivalent to the shipped tier-2 programs, render state
+  identical. Tier-1 programs (simpler mobile lighting) are not reproduced by this project's tier settings.

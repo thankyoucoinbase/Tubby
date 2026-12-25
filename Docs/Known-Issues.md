@@ -1,6 +1,6 @@
 # Known issues
 
-- **Shaders that do not compile yet** (Present, Glass, Window Glass, Merry Minty, AnotherWaterShader; Tubby Fur is done): the
+- **Shaders that do not compile yet** (Merry Minty, AnotherWaterShader; Tubby Fur, Glass, Window Glass and Present are done): the
   shipped-program ports are too large for the shader compiler; clean rewrites are in progress. Until then 120 of Main Scene's
   825 renderers draw without a shader.
 - **BAKERY_TRIPLESH**: one material uses a keyword the public Bakery shader lacks (the game's Bakery is newer).
